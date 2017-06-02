@@ -1,4 +1,4 @@
-Troubleshooting??? I thought this was all supposed to be "seamless"? OK you've called me out! Things shouldn't go wrong, but if they do, take a look at the [FAQs](#troubleshooting-and-faqs) for inspiration.
+Troubleshooting??? I thought this was all supposed to be "seamless"? OK you've called me out! Things shouldn't go wrong, but if they do, take a look at the [FAQs](https://github.com/domaindrivendev/Swashbuckle/wiki/5-Troubleshooting-and-FAQ's) for inspiration.
 
 ## Customizing the Generated Swagger Docs ##
 
