@@ -1,5 +1,3 @@
-## Getting Started ##
-
 There are currently two Nuget packages - the Core library (Swashbuckle.Core) and a convenience package (Swashbuckle)  - that provides automatic bootstrapping. The latter is only applicable to regular IIS hosted Web APIs. For all other hosting environments, you should only install the Core library and then follow the instructions below to manually enable the Swagger routes.
 
 Once installed and enabled, you should be able to browse the following Swagger docs and UI endpoints respectively:
