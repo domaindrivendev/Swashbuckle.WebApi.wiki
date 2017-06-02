@@ -8,7 +8,7 @@
 8. [Deploying behind Load Balancer / Reverse Proxies](#deploying-behind-load-balancer--reverse-proxies)
 9. [500 : {"Message":"An error has occurred."}](#500--messagean-error-has-occurred)
 
-### Swagger-ui showing "Can't read swagger JSON from ..."
+### Swagger-ui showing "Can't read swagger JSON from"
 
 If you see this message, it means the swagger-ui received an unexpected response when requesting the Swagger document. You can troubleshoot further by navigating directly to the discovery URL included in the error message. This should provide more details.
 
